@@ -12,7 +12,7 @@
 - ⚡ Fun fact: contributor to **CPython** → https://github.com/python/cpython
 - 🔭 Learning Swift by making an **spatial computing** app for **Apple Vision Pro**
 - 🔎 I made [Securday](http://www.securday.com) a natural-language network scanner
-- 🤖 Check out my [Tindie store](https://www.tindie.com/products/zitterbewegung/psychic-paper/) where I sell 
+- 🤖 Check out my [Tindie store](https://www.tindie.com/products/zitterbewegung/psychic-paper/) where I sell psychic paper a blue / red team identification tool
 - 🌱 Learning **Swift** and **JavaScript**
 - 👯 Open to collaborating on **spatial data presentation** projects
 
