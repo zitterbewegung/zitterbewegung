@@ -2,7 +2,8 @@
 
 
 ### Quick facts
-- 𝝅  I do vibe proving using [Aristotle](https://aristotle.harmonic.fun) and chatgpt
+- 🤖 My favorite Foundation Model services are ChatGPT, Claude and Siri (the new one SiriAI)
+- 𝝅  I do vibe proving using [Aristotle](https://aristotle.harmonic.fun) 
 - 🐍 **Expert in Python**
 - 👨‍💻 I do freelance software development. Contact me at zitterbewegung at gmail dot com
 - 💼 Also, Seeking roles as a software engineer intersection for backend **Python** or full stack **Javascript** / **Typescript** development
