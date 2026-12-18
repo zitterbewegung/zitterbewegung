@@ -24,15 +24,71 @@
 
 # GitHub Contributions by **zitterbewegung**
 
-### [The Python programming language](https://github.com/python/cpython)  
-  
+### [The Python programming language (CPython)](https://github.com/python/cpython)
 
-- Corrected behavior of the exponent operator (`**`) to prevent `Fraction` from being cast to `float` with arbitrary exponents.
-  - **PR #119242 (May 2024).**
-  
-- Implemented sharding to run `test_asyncio` sub-tests in parallel resulting in a 1.5x speedup.
-  - **PR #103927 (April 2023). ** 
-- Triaged issue [84129](https://github.com/python/cpython/issues/84129) to be closed due to being open for five years.
+**4 merged pull requests · 9 submitted pull requests · 2 authored issues · 22 issue discussions** (GitHub search, December 2026).
+
+#### Merged contributions
+
+| Contribution | Pull request | Upstream commit | Merged |
+| --- | --- | --- | --- |
+| Fixed Fraction exponentiation interoperability with arbitrary classes implementing `__rpow__`, avoiding implicit conversion to float. | [#119242](https://github.com/python/cpython/pull/119242) | [b9965ef](https://github.com/python/cpython/commit/b9965ef282d6662145d2e05b080c811132ce6fde) | May 2024 |
+| Ported parallel asyncio test sharding from Cinder, reducing reported test-suite wall time from 5m 26s to 3m 39s (32.8% reduction, approximately 1.49× speedup); a four-worker run reported a 10% reduction. | [#103927](https://github.com/python/cpython/pull/103927) | [9e011e7](https://github.com/python/cpython/commit/9e011e7c77dad7d0bbb944c44891531606caeb21) | April 2023 |
+| Clarified when `subprocess.Popen.returncode` is updated. | [#92181](https://github.com/python/cpython/pull/92181) | [68f5836](https://github.com/python/cpython/commit/68f583658247ceced323d79e1cf775c91c53c019) | April 2023 |
+| Ported Argument Clinic support for `socket.__init__` from Cinder. | [#92237](https://github.com/python/cpython/pull/92237) | [000a072](https://github.com/python/cpython/commit/000a072318f8709dfe5c2f8c63dfa4a57f075674) | May 2022 |
+
+The performance figures are historical measurements reported in the upstream commit. The asyncio and socket changes were collaborative contributions.
+
+<details>
+<summary>Other submitted pull requests (5)</summary>
+
+- [#119228](https://github.com/python/cpython/pull/119228) — Fraction reflected exponentiation fix.
+- [#103934](https://github.com/python/cpython/pull/103934) — Parallel asyncio and multiprocessing test sharding.
+- [#103859](https://github.com/python/cpython/pull/103859) — Split asyncio tests.
+- [#103852](https://github.com/python/cpython/pull/103852) — Unittest sharding for asyncio test long tails.
+- [#92167](https://github.com/python/cpython/pull/92167) — Clarify subprocess polling.
+
+These PRs were closed without individual merges; several were earlier iterations of merged work.
+
+</details>
+
+#### Issues authored
+
+- [#92210](https://github.com/python/cpython/issues/92210) — Port Argument Clinic support for socket initialization from Cinder (completed).
+- [#92197](https://github.com/python/cpython/issues/92197) — Port Argument Clinic support for `lru_cache_new` from Cinder (completed).
+
+<details>
+<summary>Issue discussions (22, including #92210 above)</summary>
+
+- [#119535](https://github.com/python/cpython/issues/119535) — pythonπ in virtual environments.
+- [#119189](https://github.com/python/cpython/issues/119189) — Fraction reflected exponentiation.
+- [#103854](https://github.com/python/cpython/issues/103854) — Virtual environments and sudo.
+- [#102205](https://github.com/python/cpython/issues/102205) — Multiprocessing serialization on Apple Silicon.
+- [#92210](https://github.com/python/cpython/issues/92210) — Socket Argument Clinic.
+- [#89968](https://github.com/python/cpython/issues/89968) — Invisible control characters.
+- [#87513](https://github.com/python/cpython/issues/87513) — IDLE on Apple Silicon.
+- [#87334](https://github.com/python/cpython/issues/87334) — macOS and Homebrew installation conflicts.
+- [#86447](https://github.com/python/cpython/issues/86447) — ProcessPoolExecutor on macOS.
+- [#85255](https://github.com/python/cpython/issues/85255) — plistlib year-zero dates.
+- [#84129](https://github.com/python/cpython/issues/84129) — Older OS X compatibility (triage).
+- [#82037](https://github.com/python/cpython/issues/82037) — Python launcher installations.
+- [#72626](https://github.com/python/cpython/issues/72626) — ensurepip on macOS Sierra.
+- [#68690](https://github.com/python/cpython/issues/68690) — OS X installer package versions.
+- [#60436](https://github.com/python/cpython/issues/60436) — Curses Textbox backspace.
+- [#56803](https://github.com/python/cpython/issues/56803) — Macintosh Python documentation.
+- [#49475](https://github.com/python/cpython/issues/49475) — Shell profile PATH updates.
+- [#45010](https://github.com/python/cpython/issues/45010) — Subprocess return-code documentation.
+- [#42997](https://github.com/python/cpython/issues/42997) — Hard-link installation failures.
+- [#40084](https://github.com/python/cpython/issues/40084) — SAX2 property encoding.
+- [#39394](https://github.com/python/cpython/issues/39394) — FTP RFC 959 compliance.
+- [#37428](https://github.com/python/cpython/issues/37428) — RFC 2387 multipart/related email.
+
+</details>
+
+Other PR discussions: [#19008](https://github.com/python/cpython/pull/19008) (older OS X compatibility), [#5578](https://github.com/python/cpython/pull/5578) (datetime parsing).
+
+[All authored PRs](https://github.com/python/cpython/pulls?q=is%3Apr+author%3Azitterbewegung) · [Authored issues](https://github.com/python/cpython/issues?q=is%3Aissue+author%3Azitterbewegung) · [Commit history](https://github.com/python/cpython/commits?author=zitterbewegung) · [All involvement](https://github.com/search?q=repo%3Apython%2Fcpython+involves%3Azitterbewegung&type=issues)
+
 ---
 
 # Talks
