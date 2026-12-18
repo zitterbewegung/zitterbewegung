@@ -104,43 +104,17 @@ These PRs were closed without individual merges; several were earlier iterations
 
 # Talks
 
-## 2025
-- **To pickle or not to pickle**  
-  ![badge](https://img.shields.io/badge/Event-ChiPy-3776AB) ![badge](https://img.shields.io/badge/Type-User%20Group-6c757d) — Jun 11, 2025  
-  [Talk page + Slides](https://www.chipy.org/talks/topics/past/1705/) [![Slides](https://img.shields.io/badge/Slides-Deck-0A66C2)](https://www.chipy.org/talks/topics/past/1705/)
-
-## 2024
-- **Psychic Paper: Making E-Ink Access Badges Accessible for Anyone**  
-  ![badge](https://img.shields.io/badge/Event-DEF%20CON-000000) ![badge](https://img.shields.io/badge/Track-Creator%20Stage-343a40) — Aug 2024  
-  [Video](https://www.youtube.com/watch?v=ssLu8xHMwSk) [![Watch](https://img.shields.io/badge/Watch-YouTube-FF0000?logo=youtube)](https://www.youtube.com/watch?v=ssLu8xHMwSk) • [Program PDF](https://media.defcon.org/DEF%20CON%2032/DEF%20CON%2032%20program.pdf)
-
-- **Psychic Paper: Cloning RFID badges and the Photo ID on them** *(Skytalks are not recorded.)*  
-  ![badge](https://img.shields.io/badge/Event-Skytalks-39FF14) — Aug 6, 2024  
-  [Announcement](https://twitter.com/dcskytalks/status/1819065605280190468)
-
-- **Exploring Cellular Automata in Python using Golly**  
-  ![badge](https://img.shields.io/badge/Event-ChiPy-3776AB) — Apr 11, 2024  
-  [Event page](https://www.chipy.org/meetings/247/) • [Video](https://www.youtube.com/watch?v=cnG14Ue_B3w) [![Watch](https://img.shields.io/badge/Watch-YouTube-FF0000?logo=youtube)](https://www.youtube.com/watch?v=cnG14Ue_B3w)
-
-## 2023
-- **Saturday: A natural language network scanning tool**  
-  ![badge](https://img.shields.io/badge/Event-DEF%20CON-000000) ![badge](https://img.shields.io/badge/Track-Demo%20Labs-343a40) — Aug 12, 2023  
-  [Forum post](https://forum.defcon.org/node/246321)
-
-- **Saturday: A natural language network scanning tool**  
-  ![badge](https://img.shields.io/badge/Event-ChiPy-3776AB) — Oct 24, 2023  
-  [Past meetings page](https://www.chipy.org/meetings/past/?page=8)
-
-## 2021
-- **How to Make Friends and Influence Users with Hugging Face**  
-  ![badge](https://img.shields.io/badge/Event-PyOhio-f37726) — Jul 31, 2021  
-  [Program page](https://www.pyohio.org/2021/program/talks/how-to-make-friends-and-influence-users-with-huggingface) • [Video](https://www.youtube.com/watch?v=EKU9UG5vU_k) [![Watch](https://img.shields.io/badge/Watch-YouTube-FF0000?logo=youtube)](https://www.youtube.com/watch?v=EKU9UG5vU_k)
-
-- **Making fake tweets with Transformers**  
-  ![badge](https://img.shields.io/badge/Event-THOTCON-8a2be2) — Oct 9, 2021  
-  [Schedule](https://www.thotcon.org/archive/schedule-0xB.html) • [Speaker/Abstract](https://www.thotcon.org/archive/speakers-0xB.html)
-
-## 2018
-- **Calculating pi using Django and Solidity on the Ethereum Blockchain**  
-  ![badge](https://img.shields.io/badge/Event-ChiPy-3776AB) — Apr 12, 2018  
-  [Meeting page](https://www.chipy.org/meetings/66/)
+| Date | Event | Talk | Resources |
+| --- | --- | --- | --- |
+| 2026-07-09 | ChiPy | Pulto A Spatial Jupyter client for the Apple Vision Pro | [Talk and slides](https://www.chipy.org/talks/topics/past/2762/) · [Meeting](https://www.chipy.org/meetings/1146/) |
+| 2026-06-11 | ChiPy | You're Not Being Replaced You're Being Multiplied. | [Meeting and slides listing](https://www.chipy.org/meetings/1113/) |
+| 2025-06-11 | ChiPy | To pickle or not to pickle | [Talk and slides](https://www.chipy.org/talks/topics/past/1705/) |
+| 2024-12-12 | ChiPy · Lightning talk | Swift | [Meeting](https://www.chipy.org/meetings/290/) |
+| 2024-08-10 | DEF CON 32 · Creator Stage | Psychic Paper: Making E-Ink Access Badges Accessible for Anyone | [Video](https://www.youtube.com/watch?v=ssLu8xHMwSk) · [Program](https://media.defcon.org/DEF%20CON%2032/DEF%20CON%2032%20program.pdf) · [Schedule](https://defcon.outel.org/defcon32/dc32_schedule.pdf#page=1269) |
+| 2024-08-06 | Skytalks | Psychic Paper: Cloning RFID badges and the Photo ID on them | [Announcement](https://twitter.com/dcskytalks/status/1819065605280190468) · Not recorded |
+| 2024-04-11 | ChiPy | Exploring Cellular Automata in Python using Golly | [Meeting](https://www.chipy.org/meetings/247/) · [Video](https://www.youtube.com/watch?v=cnG14Ue_B3w) |
+| 2023-10-24 | ChiPy | Saturday: A natural language network scanning tool | [Past meetings](https://www.chipy.org/meetings/past/?page=8) |
+| 2023-08-12 | DEF CON 31 · Demo Labs | Saturday: A natural language network scanning tool | [Forum](https://forum.defcon.org/node/246321) · [Schedule](https://defcon.outel.org/defcon31/dc31_schedule.pdf#page=1175) |
+| 2021-10-09 | THOTCON | Making fake tweets with Transformers | [Schedule](https://www.thotcon.org/archive/schedule-0xB.html) · [Speaker/abstract](https://www.thotcon.org/archive/speakers-0xB.html) |
+| 2021-07-31 | PyOhio | How to Make Friends and Influence Users with Hugging Face | [Program](https://www.pyohio.org/2021/program/talks/how-to-make-friends-and-influence-users-with-huggingface) · [Video](https://www.youtube.com/watch?v=EKU9UG5vU_k) |
+| 2018-04-12 | ChiPy | Calculating pi using Django and Solidity on the Ethereum Blockchain | [Meeting](https://www.chipy.org/meetings/66/) |
